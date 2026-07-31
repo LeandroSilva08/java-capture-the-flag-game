@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","url":"allpackages-index.html"},{"l":"Entidades"},{"l":"Estruturas.Exceptions"},{"l":"Estruturas.Grafo"},{"l":"Estruturas.Interfaces"},{"l":"Estruturas.LinkedList"},{"l":"Movement"},{"l":"Movement.Algoritms"}]
